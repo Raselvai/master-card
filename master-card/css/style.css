@@ -1,0 +1,150 @@
+@font-face {
+    font-family: 'MarkPro Medium';
+    src: url('../webfonts/MarkPro-Medium.eot');
+    src: url('../webfonts/MarkPro-Medium.eot?#iefix') format('embedded-opentype'),
+        url('../webfonts/MarkPro-Medium.woff2') format('woff2'),
+        url('../webfonts/MarkPro-Medium.woff') format('woff'),
+        url('../webfonts/MarkPro-Medium.ttf') format('truetype'),
+        url('../webfonts/MarkPro-Medium.svg#MarkPro-Medium') format('svg');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'FrutigerNextPro Bold';
+    src: url('../webfonts/FrutigerNextPro-Bold.eot');
+    src: url('../webfonts/FrutigerNextPro-Bold.eot?#iefix') format('embedded-opentype'),
+        url('../webfonts/FrutigerNextPro-Bold.woff2') format('woff2'),
+        url('../webfonts/FrutigerNextPro-Bold.woff') format('woff'),
+        url('../webfonts/FrutigerNextPro-Bold.ttf') format('truetype'),
+        url('../webfonts/FrutigerNextPro-Bold.svg#FrutigerNextPro-Bold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+button:focus, input:focus, textarea:focus {
+	outline: 0;
+}
+
+body {
+  font-family: 'MarkPro Medium';
+}
+
+.container {
+	max-width: 1230px !important;
+}
+
+.mastercard_wrapper {
+	padding: 80px 0;
+}
+
+.mastercard_wrapper h2 {
+    font-family: 'FrutigerNextPro Bold';
+    font-size: 45px;
+    text-align: center;
+    margin: 0;
+    padding-bottom: 30px;
+}
+
+.mastercard_wrapper h2 span {
+	color: #FF5F00;
+}
+
+.mastercard_wrapper .mastercard_item {
+    margin-top: 30px;
+    border: 2px solid #b1b1b1;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.4s all ease-in-out;
+    max-width: 277px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.mastercard_wrapper .mastercard_item:hover {
+	  box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+
+.mastercard_wrapper .mastercard_item figure {
+	width: 100%;
+	height: 100%;
+	position: relative;
+}
+
+.mastercard_wrapper .mastercard_item figure img {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+}
+
+.mastercard_wrapper .mastercard_item figure ul {
+    margin: 0;
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    text-align: center;
+    transition: 0.4s all ease-in-out;
+    visibility: hidden;
+    opacity: 0;
+}
+
+.mastercard_wrapper .mastercard_item:hover figure ul {
+	  bottom: -17px;
+	  visibility: visible;
+	  opacity: 1;
+}
+
+.mastercard_wrapper .mastercard_item figure ul li {
+	display: inline-block;
+}
+
+.mastercard_wrapper .mastercard_item figure ul li a {
+    background: #FF5F00;
+    width: 33px;
+    height: 33px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-size: 14px;
+    border-radius: 7px;
+    margin: 0 3px;
+    transition: 0.4s all ease-in-out;
+}
+
+.mastercard_wrapper .mastercard_item figure ul li a:hover {
+	  text-decoration: none;
+	  opacity: 0.7;
+}
+
+.mastercard_wrapper .mastercard_item .mastercard_content {
+    padding: 22px;
+    text-align: center;
+}
+
+.mastercard_wrapper .mastercard_item .mastercard_content h3 {
+    font-size: 24px;
+    margin: 10px 0 0 0;
+    font-family: 'FrutigerNextPro Bold';
+}
+
+.mastercard_wrapper .mastercard_item .mastercard_content h3 a {
+	  color: #000000;
+	  text-decoration: none;
+}
+
+.mastercard_wrapper .mastercard_item .mastercard_content p {
+    font-size: 13px;
+    margin: 7px 0 0 0;
+    color: #444444;
+}
